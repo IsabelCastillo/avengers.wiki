@@ -4,4 +4,4 @@ Welcome to the avengers wiki!
 
 
 ### Instalación
-Instalacion[Instalacion](Instalacion)
+[Instalación](Instalación)
